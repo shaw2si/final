@@ -55,20 +55,30 @@ nav a:hover {
 }
 
 main {
-  display: grid;
-  grid-template-columns: 3fr 1fr;
+  display: block;
   gap: 1rem;
   padding: .5rem;
 }
 
 section {
   display: flex;
-  flex-direction: column;
   border: 1px solid black;
   width: 85%;
   margin: 30px auto;
   padding: 20px;
   box-sizing: border-box;
+}
+
+section h2 {
+  font-size: 225%;
+}
+
+.left-section {
+  text-align: left;
+}
+
+.right-section h2 {
+  text-align: right;
 }
 
 footer {
