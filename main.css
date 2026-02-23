@@ -61,20 +61,22 @@ main {
 }
 
 section {
-  border: 1px solid black;
   width: 85%;
-  margin: 30px auto;
-  padding: 20px;
+  margin: 50px auto;
+  padding: 40px;
+  border-radius: 12px;
   box-sizing: border-box;
   display: flex;
-  flex-direction: column; /* Stack h2 and content vertically */
-  background-color: lightblue;
+  flex-direction: column;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 20px black;
 }
 
 .content {
   display: flex;
-  align-items: flex-start;
-  gap: 20px;
+  align-items: center;
+  gap: 40px;
+  margin-top: 20px;
 }
 
 .left-section .content {
@@ -90,18 +92,23 @@ section {
 }
 
 h2 {
-  font-size: 225%;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
 }
 
 .content img {
-  width: 25%;
-  min-width: 200px;
-  max-width: 300px;
-  height: auto;
+  width: 280px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+
 }
 
 .content p {
-  font-size: 150%;
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 500px;
 }
 
 footer {
