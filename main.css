@@ -61,24 +61,47 @@ main {
 }
 
 section {
-  display: flex;
   border: 1px solid black;
   width: 85%;
   margin: 30px auto;
   padding: 20px;
   box-sizing: border-box;
+  display: flex;
+  flex-direction: column; /* Stack h2 and content vertically */
+  background-color: lightblue;
 }
 
-section h2 {
-  font-size: 225%;
+.content {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
 }
 
-.left-section {
-  text-align: left;
+.left-section .content {
+  flex-direction: row;
+}
+
+.right-section .content {
+  flex-direction: row-reverse;
 }
 
 .right-section h2 {
   text-align: right;
+}
+
+h2 {
+  font-size: 225%;
+}
+
+.content img {
+  width: 25%;
+  min-width: 200px;
+  max-width: 300px;
+  height: auto;
+}
+
+.content p {
+  font-size: 150%;
 }
 
 footer {
@@ -90,7 +113,38 @@ footer {
   font-style: italic;
 }
 
-img {
-  max-width: 100%;
-  height: auto;
+.menu-page {
+  width: 85%;
+  margin: 40px auto;
+}
+
+.menu-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 40px;
+}
+
+.menu-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+
+.menu-column h2 {
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.menu-item {
+  padding-bottom: 25px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #aaa;
+}
+
+.menu-item h3 {
+  margin-bottom: 10px;
+}
+
+.menu-item p {
+  margin: 5px 0;
 }
